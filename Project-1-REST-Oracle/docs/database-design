@@ -1,5 +1,9 @@
-3	Input Format
-JSON request:
-{ "customerId": 101, "customerName": "John", "email": "john@example.com", "city": "Bengaluru" } 4. Expected Output
-Successful response:
-{ "status": "SUCCESS", "message": "Customer created successfully", "customerId": 101 }
+7. Testing
+
+Test scenarios will include:
+Successful customer creation.
+Successful customer retrieval.
+Customer not found.
+Duplicate customer creation.
+Invalid input data.
+Database error handling.
