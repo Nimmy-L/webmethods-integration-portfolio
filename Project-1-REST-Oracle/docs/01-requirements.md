@@ -13,6 +13,7 @@ Retrieving customer details using Customer ID.
 Updating existing customer information.
 
 Handling invalid requests and database errors.
+
 2. Integration Architecture
 
 REST Client → webMethods Integration Server → Flow Services → JDBC Adapter → Oracle Database.
