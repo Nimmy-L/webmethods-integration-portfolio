@@ -1,0 +1,5 @@
+3	Input Format
+JSON request:
+{ "customerId": 101, "customerName": "John", "email": "john@example.com", "city": "Bengaluru" } 4. Expected Output
+Successful response:
+{ "status": "SUCCESS", "message": "Customer created successfully", "customerId": 101 }
